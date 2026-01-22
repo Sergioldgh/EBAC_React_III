@@ -24,3 +24,26 @@
     margin: 5px 0;
     color: #333;
 }
+
+img {
+    width: 150px;
+    padding-right: 50px;
+}
+
+p{
+    color: #f01616;
+    font-size: x-large;
+    text-align: center;
+}
+
+.cargando{
+    color: #1db954;
+    font-size: large;
+    font-weight: bold;
+}
+
+.artist{
+    color: #0505fd;
+    font-size: medium;
+    font-weight: bold;
+}
